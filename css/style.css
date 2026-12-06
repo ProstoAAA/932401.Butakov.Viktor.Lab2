@@ -98,6 +98,7 @@ h2 {
 
 
 .top-skill {
+    position: relative;
     padding-top: 45px;
 }
 
@@ -106,8 +107,7 @@ h2 {
     position: absolute;
     top: 8px;
 
-
-    left: calc(33.333% - 121.33px);
+    right: 8px;
 
     width: 100px;
     text-align: center;
@@ -257,11 +257,6 @@ footer {
     .skills-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-
-    .badge {
-        left: calc(50% - 118px);
-    }
-
 }
 
 /* Мобильные устройства */
@@ -291,9 +286,4 @@ footer {
 
     .skills-grid {
         grid-template-columns: 1fr;
-    }
-
-    .badge {
-        left: calc(100% - 108px);
-    }
-}
+    }}
