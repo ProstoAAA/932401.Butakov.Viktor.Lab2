@@ -251,7 +251,6 @@ footer {
     margin-top: auto;
 }
 
-/* Планшеты */
 @media (max-width: 900px) {
 
     .skills-grid {
@@ -259,7 +258,6 @@ footer {
     }
 }
 
-/* Мобильные устройства */
 @media (max-width: 650px) {
 
     .page-layout {
