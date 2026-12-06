@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>О себе — Студент-разработчик</title>
+
+    <style>
+     
+        input[type="email"] {
+            padding: 12px;
+            border-radius: 8px;
+        }
+
+        input[type="email"]:focus {
+            border-color: var(--accent-color);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header style="padding: 20px;">
+
+        <h1>Бутаков Виктор: базовая информация</h1>
+
+        <img src="images/Cat.png"
+             alt="Красивый кот"
+             width="150"
+             height="150">
+
+    </header>
+
+  
+    <div class="page-layout">
+
+    
+        <main>
+
+     
+            <section>
+                <h2>Навыки</h2>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card top-skill">
+                        <span class="badge">Лучший навык</span>
+
+                        <h3>Python</h3>
+                        <p>Разработка приложений и работа с данными</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>C++</h3>
+                        <p>Разработка программ и алгоритмов</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>SQL</h3>
+                        <p>Создание и анализ баз данных</p>
+                    </div>
+
+                </div>
+            </section>
+
+      
+            <section>
+                <h2>Проекты</h2>
+
+                <ol>
+                    <li>
+                        Создание баз данных и использование SQL
+                        для анализа данных
+                    </li>
+
+                    <li>
+                        Создание модели LLM для анализа данных
+                        и коммуникации с пользователем
+                    </li>
+
+                    <li>Телеграм-бот на Python</li>
+                </ol>
+            </section>
+
+      
+            <section>
+                <h2>Обратная связь</h2>
+
+                <form>
+
+                    <label for="username">Имя</label>
+                    <input type="text"
+                           id="username"
+                           name="username"
+                           placeholder="Введите имя">
+
+                    <label for="email">Email</label>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Введите email">
+
+                    <label for="message">Сообщение</label>
+                    <textarea id="message"
+                              name="message"
+                              placeholder="Введите сообщение"></textarea>
+
+                    <button type="submit">Отправить</button>
+
+                </form>
+            </section>
+
+        </main>
+
+      
+        <aside>
+
+            <h3>Любимые инструменты</h3>
+
+            <ul>
+                <li>Visual Studio Code</li>
+                <li>PyCharm</li>
+                <li>CLion</li>
+            </ul>
+
+            <p>
+                <a href="https://github.com"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Мой профиль на GitHub
+                </a>
+            </p>
+
+        </aside>
+
+    </div>
+
+
+    <footer>
+        <p>&copy; © 2026 Бутаков Виктор. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>
